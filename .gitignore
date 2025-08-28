@@ -1,0 +1,29 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# SQLite database
+*.db
+
+# Flask cache / instance
+instance/
+*.pid
+
+# Environment variables / config
+.env
+*.env
+
+# Virtual environment
+venv/
+env/
+.venv/
+ENV/
+
+# Logs
+*.log
+
+# IDE / Editor settings
+.vscode/
+.idea/
+*.swp

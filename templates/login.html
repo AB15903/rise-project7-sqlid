@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>{{ mode }} Login</h2>
+<form method="post">
+  Username: <input type="text" name="username"><br><br>
+  Password: <input type="password" name="password"><br><br>
+  <button type="submit">Login</button>
+</form>
+<p style="color:red;">{{ message }}</p>
+<p><a href='/'>⬅ Back Home</a></p>
+{% endblock %}
